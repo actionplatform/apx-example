@@ -8,7 +8,7 @@ from pathlib import Path
 from action_platform.abc import DeployTarget
 from action_platform.core.context import Check, Context, DeployResult, Diagnosis
 from action_platform.core.exception import DeployError
-from action_platform.logging import logger
+from action_platform.runtime.logging import logger
 
 from apx_example.abc import Cloud, Readiness
 from apx_example.checks import OverlayCheck

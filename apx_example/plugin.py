@@ -6,7 +6,7 @@ from pathlib import Path
 
 from action_platform.abc import Option, Plugin, Surface
 from action_platform.core.context import Context, DeployResult
-from action_platform.logging import logger
+from action_platform.runtime.logging import logger
 
 from apx_example import cli
 from apx_example.rules import StrictRules

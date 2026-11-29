@@ -38,7 +38,7 @@ class MyPlugin(Plugin):
 - `options` are what an organization fills in under Plugins → Configure; the platform stores them and passes each to a deploy as `AP_<SLUG>_<KEY>` (upper case, `-` → `_`) in `ctx.env`, plus `AP_APP=<org>/<project>/<app>`.
 - `register` declares only. No network, no threads, no file writes at import or in `register`.
 - Never monkey-patch `action_platform.*`; replace a slot (`surface.core.replace("gitflow_rules", MyRules)`) or ask for a hook.
-- Log through `self.logger` (or `action_platform.logging.logger`): it reaches the platform's job log.
+- Log through `self.logger` (or `action_platform.runtime.logging.logger`): it reaches the platform's job log.
 
 ## 3. `DeployTarget` (`action_platform.abc.DeployTarget`)
 
