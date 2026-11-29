@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.3.1 — 2026-11-28
+
+### Documentation
+- **readme:** the README leads with what the plugin does, how to install it and where it fits in Action Platform (#12)
+
 ## v0.3.0 — 2026-09-27
 
 ### Features
