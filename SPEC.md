@@ -34,7 +34,7 @@ class MyPlugin(Plugin):
 `overlays` points at a folder shaped like the templates repository; `register` declares only (tools, commands, slots); `after_release(ctx)` and `after_deploy(results)` are optional hooks.
 
 - `needs` lists every host the plugin talks to and every environment variable it reads; the CLI shows it before installing.
-- An `Option` may carry `action_label` and `action_url` (and `action_copy`, a command copied to the clipboard): the Configure dialog shows a button that opens the page where the value comes from, `{issuer}` and `{organization}` filled in. apx-aws-lambda's **Connect AWS** is one.
+- An `Option` may carry `action_label` and `action_url` (and `action_copy`, a command copied to the clipboard): the Configure dialog shows a button that opens the page where the value comes from, `{issuer}` and `{organization}` filled in. apx-aws's **Connect AWS** is one.
 - `options` are what an organization fills in under Plugins → Configure; the platform stores them and passes each to a deploy as `AP_<SLUG>_<KEY>` (upper case, `-` → `_`) in `ctx.env`, plus `AP_APP=<org>/<project>/<app>`.
 - `register` declares only. No network, no threads, no file writes at import or in `register`.
 - Never monkey-patch `action_platform.*`; replace a slot (`surface.core.replace("gitflow_rules", MyRules)`) or ask for a hook.
@@ -80,7 +80,7 @@ Shaped like the templates repository: `cookiecutter.json`, `{{cookiecutter.proje
 - `requirements/` — the least-privilege policy the deploy needs;
 - `DEPLOY.md` — how to set it up by hand.
 
-No `_lang/<language>/` folders, no handler files. [apx-aws-lambda](https://github.com/actionplatform/apx-aws-lambda) is the reference.
+No `_lang/<language>/` folders, no handler files. [apx-aws](https://github.com/actionplatform/apx-aws) is the reference.
 
 ## 5. Tools and commands
 
