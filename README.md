@@ -57,7 +57,7 @@ Reference: [writing a plugin](https://github.com/actionplatform/action-platform/
 
 ## How it fits in Action Platform
 
-Everything cloud-specific or service-specific in [Action Platform](https://github.com/actionplatform/action-platform) is a plugin: deploy targets, CI runners, access providers, release strategies, changelog formats, MCP tools, CLI commands and cloud overlays. The real ones — [apx-aws-lambda](https://github.com/actionplatform/apx-aws-lambda), [apx-dokploy](https://github.com/actionplatform/apx-dokploy), [apx-jenkins](https://github.com/actionplatform/apx-jenkins) and [apx-sentry](https://github.com/actionplatform/apx-sentry) — follow the same contract, and the catalog is [plugins-index](https://github.com/actionplatform/plugins-index).
+Everything cloud-specific or service-specific in [Action Platform](https://github.com/actionplatform/action-platform) is a plugin: deploy targets, CI runners, access providers, release strategies, changelog formats, MCP tools, CLI commands and cloud overlays. The real ones — [apx-aws](https://github.com/actionplatform/apx-aws), [apx-dokploy](https://github.com/actionplatform/apx-dokploy), [apx-jenkins](https://github.com/actionplatform/apx-jenkins) and [apx-sentry](https://github.com/actionplatform/apx-sentry) — follow the same contract, and the catalog is [plugins-index](https://github.com/actionplatform/plugins-index).
 
 ## Contributing
 
