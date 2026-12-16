@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.3.3 — 2026-12-16
+
+### Bug Fixes
+- align the platform.toml scope with the hosted platform (#25) (#26)
+- import logging from action_platform.runtime.logging
+
+### Docs
+- reference apx-aws instead of apx-aws-lambda (#21) (#22)
+- **agents:** forbid AI references (#19) (#20)
+
+### Chores
+- **platform:** declare scopes and the deploy target (#23)
+- **release:** 0.3.2 (#17)
+
 ## v0.3.2 — 2026-11-29
 
 ### Bug Fixes
