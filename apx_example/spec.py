@@ -18,12 +18,12 @@ class Spec:
     env: dict[str, str]
 
     @classmethod
-    def of(cls, ctx: Context) -> Spec:
+    def of(cls, ctx: Context, workload: dict[str, str] | None = None) -> Spec:
         return cls(
             root=ctx.repo_root,
             stage=ctx.stage or "dev",
             version=ctx.next_version,
-            env=dict(ctx.env),
+            env={**ctx.env, **(workload or {})},
         )
 
     @property

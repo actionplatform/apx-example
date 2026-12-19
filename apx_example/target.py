@@ -26,11 +26,16 @@ class ExampleTarget(DeployTarget):
 
     def __init__(self, **_: object) -> None:
         self._last: Context | None = None
+        self._workload: dict[str, str] = {}
+
+    def environment(self, ctx: Context, variables: dict[str, str]) -> None:
+        """Merge `variables` into the environment `deploy/run.sh` runs with."""
+        self._workload = {**self._workload, **variables}
 
     def spec(self, ctx: Context) -> Spec:
         self._last = ctx
 
-        return Spec.of(ctx)
+        return Spec.of(ctx, self._workload)
 
     def parts(self, spec: Spec) -> Parts:
         """One implementation per responsibility; a test or a subclass swaps one here."""
