@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.3.4 — 2026-12-19
+
+### Features
+- **target:** receive the workload environment (#32) (#33)
+
+### CI
+- skip duplicated test jobs on release branches (#29) (#31)
+- publish to PyPI when a release tag is pushed (#28) (#30)
+
 ## v0.3.3 — 2026-12-16
 
 ### Bug Fixes
