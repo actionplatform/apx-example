@@ -73,6 +73,16 @@ class TargetTest(unittest.TestCase):
         self.assertTrue(target.deploy(self.ctx(version="2.0.0")).ok)
         self.assertTrue(target.verify("2.0.0", "dev"))
 
+    def test_the_workload_environment_reaches_the_script(self):
+        (self.root / "deploy").mkdir()
+        (self.root / "deploy" / "run.sh").write_text(
+            '#!/bin/sh\n[ "$AP_RUNTIME_TOKEN" = "secret" ] || exit 4\n'
+        )
+        target = ExampleTarget()
+        target.environment(self.ctx(), {"AP_RUNTIME_TOKEN": "secret"})
+
+        self.assertTrue(target.deploy(self.ctx()).ok)
+
     def test_a_failing_script_fails_the_deploy(self):
         (self.root / "deploy").mkdir()
         (self.root / "deploy" / "run.sh").write_text("#!/bin/sh\necho broken; exit 3\n")
