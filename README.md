@@ -39,6 +39,14 @@ Writing a plugin from the documentation alone means guessing the shape: where th
 
 `SPEC.md` is the contract a plugin follows. `skills/create-plugin/SKILL.md` walks an agent through creating `apx-<slug>` from here — installable in Claude Code (`/plugin marketplace add actionplatform/apx-example`, then `/plugin install apx-example@apx-example`), read by Codex through `.codex-plugin/`, and mirrored for Cursor in `.cursor/rules/plugin.mdc`. `AGENTS.md` holds the repository rules every agent reads.
 
+## Install
+
+```bash
+action-platform plugin install example
+```
+
+Or from PyPI, next to the CLI: `pip install apx-example`.
+
 ## Use this template
 
 1. Create a repository from it, named `apx-<slug>`.
