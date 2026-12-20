@@ -23,3 +23,6 @@ package = "apx-example"
 name = "library-production"
 kind = "library"
 criticality = "medium"
+
+[gitflow.protection]
+enforce = true
