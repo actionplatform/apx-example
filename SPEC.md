@@ -9,7 +9,7 @@ A plugin is a Python package named `apx-<slug>` that the platform discovers thro
 | Name | `apx-<slug>` on PyPI, module `apx_<slug>`; the slug is `[a-z0-9-]`, not one of `core platform official admin system test internal` |
 | Dependency | `action-platform>=<min_core>`; `min_core` on the `Plugin` says the same |
 | Entry points | `action_platform.plugins` → the `Plugin` class; `action_platform.deploy_target` → each `DeployTarget` (name = the cloud, `aws/lambda`); optional `action_platform.ci_runner`, `action_platform.source_host`, `action_platform.release_strategy`, `action_platform.changelog` |
-| Layout | `apx_<slug>/{plugin.py, target.py, abc.py, spec.py, <one module per responsibility>, checks.py, tools.py, cli.py, overlays/}`, `tests/{fake.py, live/}`, `pyproject.toml`, `LAST_VERSION`, `CHANGELOG.md`, `platform.toml`, `AGENTS.md` |
+| Layout | `apx_<slug>/{plugin.py, target.py, abc.py, spec.py, <one module per responsibility>, checks.py, tools.py, cli.py, overlays/}`, `tests/{fake.py, live/}`, `pyproject.toml`, `LAST_VERSION`, `CHANGELOG.md`, `AGENTS.md` |
 | Style | no comments inside function bodies, no test docstrings, `ruff check && ruff format --check` clean, `pytest` green |
 
 ## 2. `Plugin` (`action_platform.abc.Plugin`)
